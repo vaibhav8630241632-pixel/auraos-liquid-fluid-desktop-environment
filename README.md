@@ -1,6 +1,6 @@
 # Cloudflare-Powered AI Chat Application
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/vaibhav8630241632-pixel/auraos-liquid-fluid-desktop-environment)
 
 A production-ready, full-stack AI chat application built on Cloudflare Workers, featuring persistent sessions, streaming responses, tool integration, and a modern React UI. Powered by Cloudflare Agents for stateful conversations and Cloudflare's AI Gateway for seamless model integration.
 
@@ -104,7 +104,7 @@ bun run deploy
 
 Configure custom domain via Wrangler dashboard.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/vaibhav8630241632-pixel/auraos-liquid-fluid-desktop-environment)
 
 ## Extending with MCP Tools
 
